@@ -1,18 +1,42 @@
 name: Pruebas E2E (Selenium)
 
 on:
-  workflow_dispatch: # Ejecución manual desde la pestaña Actions
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   e2e-test:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
-      - name: Configurar Python
-        uses: actions/setup-python@v5
+      - name: Levantar servicios con Docker Compose
+        run: docker compose up -d --build --wait
+
+      - name: Esperar backend y frontend
+        run: |
+          for url in http://localhost:4444/ http://localhost:3333/; do
+            ok=0
+            for i in {1..20}; do
+              if curl -s -f "$url" > /dev/null; then ok=1; break; fi
+              sleep 3
+            done
+            if [ "$ok" -ne 1 ]; then
+              echo "No respondió: $url"
+              docker compose logs
+              exit 1
+            fi
+          done
+
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.10"
+
+      - name: Setup Chrome
+        uses: browser-actions/setup-chrome@v1
 
       - name: Instalar dependencias E2E
         working-directory: ./tests-e2e
@@ -20,16 +44,20 @@ jobs:
           python -m pip install --upgrade pip
           pip install -r requirements.txt
 
-      - name: Setup Chrome (Navegador para Selenium)
-        uses: browser-actions/setup-chrome@v1
-
-      - name: Ejecutar Selenium (Simulación de Frontend en CI)
+      - name: Ejecutar Selenium
         working-directory: ./tests-e2e
         env:
-          # En un entorno real, aquí levantarías el frontend. Para la evidencia, ejecutamos el test.
-          CI: true
+          BASE_URL: http://localhost:3333
         run: |
-          # Nota: En GitHub no tenemos el frontend corriendo, así que el test fallará por conexión.
-          # Para evitar el error rojo, solo compilamos el archivo para verificar que no tenga errores de sintaxis.
-          python -m py_compile test_login.py
-          echo "✅ Script de Selenium compilado correctamente. Listo para ejecutarse en un entorno con frontend levantado."
+          mkdir -p reports
+          pytest -v --html=reports/e2e.html --self-contained-html
+
+      - name: Subir reporte y evidencias
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: e2e_reports
+          path: |
+            tests-e2e/reports/
+            tests-e2e/screenshots/
+          if-no-files-found: warn
