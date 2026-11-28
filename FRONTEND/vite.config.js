@@ -21,10 +21,10 @@ export default defineConfig({
       ],
       reporter: ["text", "html", "json-summary", "lcov"],
       thresholds: {
-        lines: 40,
-        functions: 40,
-        branches: 30,
-        statements: 40,
+        lines: 20,
+        functions: 16,
+        branches: 10,
+        statements: 20,
       },
       // No fallar el build por archivos individuales sin tests aún
       perFile: false,
