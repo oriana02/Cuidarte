@@ -1,13 +1,67 @@
 name: Pruebas de Rendimiento (Taurus)
 
 on:
-  workflow_dispatch: # Ejecución manual
+  workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   performance:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      ZAP_USER: ${{ secrets.ZAP_USER }}
+      ZAP_PASS: ${{ secrets.ZAP_PASS }}
     steps:
-      - uses: actions/checkout@v4
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Levantar servicios con Docker Compose
+        run: docker compose up -d --build --wait
+
+      - name: Esperar a que el backend responda
+        run: |
+          for i in {1..20}; do
+            if curl -s -f http://localhost:4444/ > /dev/null; then exit 0; fi
+            sleep 3
+          done
+          echo "El backend no respondió a tiempo"
+          docker compose logs
+          exit 1
+
+      - name: Crear usuario admin de pruebas
+        run: |
+          curl -s -X POST http://localhost:4444/autenticacion/registro \
+            -H "Content-Type: application/json" \
+            -d "{\"nombre_usuario\":\"$ZAP_USER\",\"password\":\"$ZAP_PASS\",\"correo\":\"pruebas@cuidarte.test\"}"
+          docker exec cuidarteplus-postgres-ev psql -U postgres -d cuidarteplus -c "
+            INSERT INTO usuario_roles (usuario_id, rol_id)
+              SELECT u.id, r.id FROM usuarios u, roles r
+              WHERE u.nombre_usuario = '$ZAP_USER' AND r.nombre = 'admin'
+              ON CONFLICT DO NOTHING;
+            DELETE FROM usuario_roles
+              WHERE usuario_id = (SELECT id FROM usuarios WHERE nombre_usuario = '$ZAP_USER')
+                AND rol_id = (SELECT id FROM roles WHERE nombre = 'paciente');"
+
+      - name: Preparar datos de prueba (paciente y tipo de examen)
+        run: |
+          TOKEN=$(curl -s -X POST http://localhost:4444/autenticacion/login \
+            -H "Content-Type: application/json" \
+            -d "{\"nombre_usuario\":\"$ZAP_USER\",\"password\":\"$ZAP_PASS\"}" | jq -r .token)
+          if [ -z "$TOKEN" ] || [ "$TOKEN" = "null" ]; then
+            echo "No se pudo obtener el JWT, revisa ZAP_USER y ZAP_PASS"
+            exit 1
+          fi
+          echo "::add-mask::$TOKEN"
+
+          PACIENTE_ID=$(curl -s -X POST http://localhost:4444/pacientes \
+            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
+            -d '{"rut":"11111111-1","primer_nombre":"Paciente","apellido_paterno":"Prueba","fecha_nacimiento":"1990-01-01","sexo":"O","email":"paciente.prueba@cuidarte.test"}' | jq -r .id)
+          TIPO_ID=$(curl -s http://localhost:4444/tipo-examen | jq -r '.[0].id')
+
+          echo "PACIENTE_ID=$PACIENTE_ID" >> "$GITHUB_ENV"
+          echo "TIPO_ID=$TIPO_ID" >> "$GITHUB_ENV"
 
       - name: Configurar Python
         uses: actions/setup-python@v5
@@ -17,13 +71,25 @@ jobs:
       - name: Instalar Taurus
         run: pip install bzt
 
-      - name: Ejecutar Taurus (Simulación de Carga)
+      - name: Ejecutar Taurus (carga, documentos y estrés)
         working-directory: ./performance
         run: |
-          # Ejecutamos Taurus, pero como no tenemos el backend corriendo en GitHub, 
-          # usaremos el modo "dry-run" (simulación) o ejecutarlo apuntando a una URL pública.
-          # Para evitar fallos, compilamos el YAML.
-          bzt taurus.yml -lint
-          echo "✅ Archivo Taurus.yml validado sintácticamente. Listo para pruebas de carga."
+          mkdir -p reports
+          bzt taurus.yml \
+            -o scenarios.crud_simple.variables.usuario="$ZAP_USER" \
+            -o scenarios.crud_simple.variables.password="$ZAP_PASS" \
+            -o scenarios.documentos.variables.usuario="$ZAP_USER" \
+            -o scenarios.documentos.variables.password="$ZAP_PASS" \
+            -o scenarios.documentos.variables.paciente_id="$PACIENTE_ID" \
+            -o scenarios.documentos.variables.tipo_examen_id="$TIPO_ID" \
+            -o scenarios.estres_200.variables.usuario="$ZAP_USER" \
+            -o scenarios.estres_200.variables.password="$ZAP_PASS" \
+            -o settings.artifacts-dir=reports
 
-      # Como no se generó el reporte por falta de servidor, no subimos artefactos para evitar error rojo.
+      - name: Subir reportes de Taurus
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: taurus_reports
+          path: performance/reports/
+          if-no-files-found: error

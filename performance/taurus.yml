@@ -1,21 +1,145 @@
 execution:
-  - concurrency: 50 # Bajamos a 50 para que no sature tu PC
-    ramp-up: 10
+  # NFR-PERF-1: operaciones CRUD simples < 300 ms
+  - scenario: crud_simple
+    concurrency: 50
+    ramp-up: 10s
     hold-for: 30s
-    scenario: carga_login
+
+  # RF-4: subida y descarga de documentos < 10 s
+  - scenario: documentos
+    concurrency: 20
+    ramp-up: 10s
+    hold-for: 30s
+    delay: 50s
+
+  # NFR-PERF-3: 200 usuarios concurrentes
+  - scenario: estres_200
+    concurrency: 200
+    ramp-up: 60s
+    hold-for: 60s
+    delay: 100s
 
 scenarios:
-  carga_login:
+  crud_simple:
+    default-address: http://localhost:4444
+    variables:
+      usuario: admin
+      password: admin
     requests:
-      - url: http://host.docker.internal:4444/autenticacion/login
+      - once:
+          - url: /autenticacion/login
+            method: POST
+            headers:
+              Content-Type: application/json
+            body:
+              nombre_usuario: ${usuario}
+              password: ${password}
+            extract-jsonpath:
+              token: $.token
+            label: Login
+      - url: /pacientes
+        method: GET
+        headers:
+          Authorization: Bearer ${token}
+        label: CRUD_listar_pacientes
+      - url: /examenes
+        method: GET
+        headers:
+          Authorization: Bearer ${token}
+        label: CRUD_listar_examenes
+      - url: /tipo-examen
+        method: GET
+        label: CRUD_tipos_examen
+
+  documentos:
+    default-address: http://localhost:4444
+    variables:
+      usuario: admin
+      password: admin
+      # valores locales por defecto; en el pipeline se sobrescriben con -o
+      paciente_id: "16"
+      tipo_examen_id: "53"
+    requests:
+      - once:
+          - url: /autenticacion/login
+            method: POST
+            headers:
+              Content-Type: application/json
+            body:
+              nombre_usuario: ${usuario}
+              password: ${password}
+            extract-jsonpath:
+              token: $.token
+            label: Login
+      # un examen nuevo por iteración (solo se permite 1 documento por examen)
+      - url: /examenes
         method: POST
         headers:
+          Authorization: Bearer ${token}
           Content-Type: application/json
-        body: '{"nombre_usuario":"admin","password":"admin"}'
-        label: "Login de Usuario"
+        body:
+          tipo_examen_medico_id: ${tipo_examen_id}
+          paciente_id: ${paciente_id}
+          diagnosis: Prueba de carga
+          tratamiento: N/A
+          observaciones: Generado por Taurus
+          notas: Prueba automatizada
+        extract-jsonpath:
+          examen_id: $.id
+        label: Crear_examen
+      - url: /documentos
+        method: POST
+        headers:
+          Authorization: Bearer ${token}
+        body:
+          examen_medico_id: ${examen_id}
+          paciente_id: ${paciente_id}
+        upload-files:
+          - param: documento
+            path: files/examen.pdf
+            mime-type: application/pdf
+        extract-jsonpath:
+          documento_id: $.documento.id
+        label: Subir_documento
+      - url: /documentos/${documento_id}
+        method: GET
+        headers:
+          Authorization: Bearer ${token}
+        label: Descargar_documento
+
+  estres_200:
+    default-address: http://localhost:4444
+    variables:
+      usuario: admin
+      password: admin
+    requests:
+      - once:
+          - url: /autenticacion/login
+            method: POST
+            headers:
+              Content-Type: application/json
+            body:
+              nombre_usuario: ${usuario}
+              password: ${password}
+            extract-jsonpath:
+              token: $.token
+            label: Login_estres
+      - url: /pacientes
+        method: GET
+        headers:
+          Authorization: Bearer ${token}
+        label: Estres_listar_pacientes
 
 reporting:
   - module: final-stats
     summary: true
     percentiles: true
     failed-labels: true
+    dump-csv: reports/resumen.csv
+  - module: passfail
+    criteria:
+      - avg-rt of CRUD_listar_pacientes>300ms for 10s, stop as failed
+      - avg-rt of CRUD_listar_examenes>300ms for 10s, stop as failed
+      - avg-rt of Subir_documento>10s for 10s, stop as failed
+      - avg-rt of Descargar_documento>10s for 10s, stop as failed
+      - failures>5% for 10s, stop as failed

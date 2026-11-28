@@ -40,12 +40,29 @@ jobs:
       - name: Dar permisos de escritura a ZAP
         run: sudo chmod -R a+w "$GITHUB_WORKSPACE" || true
 
-      - name: Ejecutar ZAP (Backend)
+      - name: Login y obtener JWT
+        env:
+          ZAP_USER: ${{ secrets.ZAP_USER }}
+          ZAP_PASS: ${{ secrets.ZAP_PASS }}
+        run: |
+          TOKEN=$(curl -s -X POST http://localhost:4444/autenticacion/login \
+            -H "Content-Type: application/json" \
+            -d "{\"nombre_usuario\":\"$ZAP_USER\",\"password\":\"$ZAP_PASS\"}" | jq -r .token)
+          if [ -z "$TOKEN" ] || [ "$TOKEN" = "null" ]; then
+            echo "No se pudo obtener el JWT, revisa usuario y contraseña"
+            exit 1
+          fi
+          echo "::add-mask::$TOKEN"
+          echo "TOKEN=$TOKEN" >> "$GITHUB_ENV"
+
+      - name: Ejecutar ZAP (Backend API con autenticación)
         run: |
           docker run --rm --network=host \
             -v "$GITHUB_WORKSPACE":/zap/wrk/:rw \
-            ghcr.io/zaproxy/zaproxy:stable zap-baseline.py \
-            -t http://localhost:4444 \
+            -e ZAP_AUTH_HEADER="Authorization" \
+            -e ZAP_AUTH_HEADER_VALUE="Bearer $TOKEN" \
+            ghcr.io/zaproxy/zaproxy:stable zap-api-scan.py \
+            -t /zap/wrk/openapi.json -f openapi -O http://localhost:4444 \
             -J zap_backend.json -w zap_backend.md -r zap_backend.html -I
 
       - name: Ejecutar ZAP (Frontend)
@@ -53,7 +70,7 @@ jobs:
           docker run --rm --network=host \
             -v "$GITHUB_WORKSPACE":/zap/wrk/:rw \
             ghcr.io/zaproxy/zaproxy:stable zap-baseline.py \
-            -t http://localhost:3333 \
+            -t http://localhost:3333 -j \
             -J zap_frontend.json -w zap_frontend.md -r zap_frontend.html -I
 
       - name: Subir reporte Backend
