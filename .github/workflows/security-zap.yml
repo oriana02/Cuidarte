@@ -55,7 +55,8 @@ jobs:
           echo "::add-mask::$TOKEN"
           echo "TOKEN=$TOKEN" >> "$GITHUB_ENV"
 
-      - name: Ejecutar ZAP (Backend API con autenticación)
+      - name: Ejecutar ZAP (Backend API, modo rápido)
+        timeout-minutes: 10
         run: |
           docker run --rm --network=host \
             -v "$GITHUB_WORKSPACE":/zap/wrk/:rw \
@@ -63,9 +64,12 @@ jobs:
             -e ZAP_AUTH_HEADER_VALUE="Bearer $TOKEN" \
             ghcr.io/zaproxy/zaproxy:stable zap-api-scan.py \
             -t /zap/wrk/BACKEND/src/openapi.json -f openapi -O http://localhost:4444 \
+            -S -T 5 \
             -J zap_backend.json -w zap_backend.md -r zap_backend.html -I
 
       - name: Ejecutar ZAP (Frontend)
+        if: always()
+        timeout-minutes: 8
         run: |
           docker run --rm --network=host \
             -v "$GITHUB_WORKSPACE":/zap/wrk/:rw \

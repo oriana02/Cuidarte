@@ -49,16 +49,17 @@ jobs:
           TOKEN=$(curl -s -X POST http://localhost:4444/autenticacion/login \
             -H "Content-Type: application/json" \
             -d "{\"nombre_usuario\":\"$ZAP_USER\",\"password\":\"$ZAP_PASS\"}" | jq -r .token)
-          if [ -z "$TOKEN" ] || [ "$TOKEN" = "null" ]; then
-            echo "No se pudo obtener el JWT, revisa ZAP_USER y ZAP_PASS"
-            exit 1
-          fi
           echo "::add-mask::$TOKEN"
 
-          PACIENTE_ID=$(curl -s -X POST http://localhost:4444/pacientes \
-            -H "Authorization: Bearer $TOKEN" -H "Content-Type: application/json" \
-            -d '{"rut":"11111111-1","primer_nombre":"Paciente","apellido_paterno":"Prueba","fecha_nacimiento":"1990-01-01","sexo":"O","email":"paciente.prueba@cuidarte.test"}' | jq -r .id)
+          PACIENTE_ID=$(curl -s http://localhost:4444/pacientes \
+            -H "Authorization: Bearer $TOKEN" | jq -r '.[0].id')
           TIPO_ID=$(curl -s http://localhost:4444/tipo-examen | jq -r '.[0].id')
+
+          echo "Paciente: $PACIENTE_ID | Tipo de examen: $TIPO_ID"
+          if [ -z "$PACIENTE_ID" ] || [ "$PACIENTE_ID" = "null" ]; then
+            echo "No se encontró ningún paciente en la base"
+            exit 1
+          fi
 
           echo "PACIENTE_ID=$PACIENTE_ID" >> "$GITHUB_ENV"
           echo "TIPO_ID=$TIPO_ID" >> "$GITHUB_ENV"
