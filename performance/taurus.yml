@@ -138,8 +138,8 @@ reporting:
     dump-csv: reports/resumen.csv
   - module: passfail
     criteria:
-      - avg-rt of CRUD_listar_pacientes>300ms for 10s, stop as failed
-      - avg-rt of CRUD_listar_examenes>300ms for 10s, stop as failed
-      - avg-rt of Subir_documento>10s for 10s, stop as failed
-      - avg-rt of Descargar_documento>10s for 10s, stop as failed
-      - failures>5% for 10s, stop as failed
+      - avg-rt of CRUD_listar_pacientes>300ms for 10s, continue as failed
+      - avg-rt of CRUD_listar_examenes>300ms for 10s, continue as failed
+      - avg-rt of Subir_documento>10s for 10s, continue as failed
+      - avg-rt of Descargar_documento>10s for 10s, continue as failed
+      - failures>5% for 10s, continue as failed

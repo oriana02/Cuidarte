@@ -62,7 +62,7 @@ jobs:
             -e ZAP_AUTH_HEADER="Authorization" \
             -e ZAP_AUTH_HEADER_VALUE="Bearer $TOKEN" \
             ghcr.io/zaproxy/zaproxy:stable zap-api-scan.py \
-            -t /zap/wrk/openapi.json -f openapi -O http://localhost:4444 \
+            -t /zap/wrk/BACKEND/src/openapi.json -f openapi -O http://localhost:4444 \
             -J zap_backend.json -w zap_backend.md -r zap_backend.html -I
 
       - name: Ejecutar ZAP (Frontend)
