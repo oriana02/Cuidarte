@@ -1,0 +1,927 @@
+[2026-11-29 02:52:12,936 INFO root] Taurus CLI Tool v1.17.4
+[2026-11-29 02:52:12,938 DEBUG root] Build: 14944 Fri Nov 20 07:32:37 UTC 2026
+[2026-11-29 02:52:12,938 DEBUG root] Extended git info:  88390a12 Release 1.17.4
+[2026-11-29 02:52:12,938 DEBUG root] Command-line options: {'log': 'C:\\Users\\vania\\AppData\\Local\\Temp\\bzt_dswq8t3x.log', 'option': None, 'quiet': None, 'verbose': None, 'no_system_configs': None, 'aliases': []}
+[2026-11-29 02:52:12,938 DEBUG root] Python: CPython 3.12.3
+[2026-11-29 02:52:12,938 DEBUG root] OS: uname_result(system='Windows', node='Vaniaalex', release='11', version='10.0.26200', machine='AMD64')
+[2026-11-29 02:52:12,938 DEBUG root] Path to interpreter: C:\Users\vania\bzt-venv\Scripts\python.exe
+[2026-11-29 02:52:12,938 DEBUG root] Path to packages: ['C:\\Users\\vania\\bzt-venv\\Scripts\\bzt.exe', 'C:\\Users\\vania\\AppData\\Local\\Programs\\Python\\Python312\\python312.zip', 'C:\\Users\\vania\\AppData\\Local\\Programs\\Python\\Python312\\DLLs', 'C:\\Users\\vania\\AppData\\Local\\Programs\\Python\\Python312\\Lib', 'C:\\Users\\vania\\AppData\\Local\\Programs\\Python\\Python312', 'C:\\Users\\vania\\bzt-venv', 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages', 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\setuptools\\_vendor']
+[2026-11-29 02:52:12,940 DEBUG root] Default python: C:\Users\vania\bzt-venv\Scripts\python.EXE
+[2026-11-29 02:52:12,948 DEBUG root] Default python3: C:\Users\vania\AppData\Local\Microsoft\WindowsApps\python3.EXE
+[2026-11-29 02:52:12,949 DEBUG root] Using personal config: C:\Users\vania\.bzt-rc
+[2026-11-29 02:52:12,949 INFO root] Starting with configs: ['C:\\Users\\vania\\.bzt-rc', 'taurus.yml']
+[2026-11-29 02:52:12,949 INFO Engine] Configuring...
+[2026-11-29 02:52:12,993 DEBUG Engine] Base configs list: ['C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2026-11-29 02:52:12,994 DEBUG Engine.Configuration] Configs: ['C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\resources/10-base-config.yml']
+[2026-11-29 02:52:12,994 DEBUG Engine.Configuration] Reading C:\Users\vania\bzt-venv\Lib\site-packages\bzt\resources/10-base-config.yml as YAML
+[2026-11-29 02:52:13,007 DEBUG Engine] User configs list: ['C:\\Users\\vania\\.bzt-rc', 'taurus.yml']
+[2026-11-29 02:52:13,007 DEBUG Engine.Configuration] Configs: ['C:\\Users\\vania\\.bzt-rc', 'taurus.yml']
+[2026-11-29 02:52:13,010 DEBUG Engine.Configuration] Reading C:\Users\vania\.bzt-rc as YAML
+[2026-11-29 02:52:13,013 DEBUG Engine.Configuration] Reading taurus.yml as YAML
+[2026-11-29 02:52:13,022 DEBUG Engine.Configuration] Configs: ['C:\\Users\\vania\\.bzt-rc', 'taurus.yml']
+[2026-11-29 02:52:13,023 DEBUG Engine.Configuration] Reading C:\Users\vania\.bzt-rc as YAML
+[2026-11-29 02:52:13,025 DEBUG Engine.Configuration] Reading taurus.yml as YAML
+[2026-11-29 02:52:13,036 INFO HTTPClient] Proxy settings not set
+[2026-11-29 02:52:13,036 DEBUG Engine] Requesting updates info: https://gettaurus.org/updates/?version=1.17.4&installID=windows-14d424e26a68
+[2026-11-29 02:52:13,037 INFO Engine] Artifacts dir: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680
+[2026-11-29 02:52:13,037 DEBUG HTTPClient] Making HTTP request GET https://gettaurus.org/updates/?version=1.17.4&installID=windows-14d424e26a68
+[2026-11-29 02:52:13,038 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective
+[2026-11-29 02:52:13,041 DEBUG urllib3.connectionpool] Starting new HTTPS connection (1): gettaurus.org:443
+[2026-11-29 02:52:13,042 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.yml
+[2026-11-29 02:52:13,058 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.json
+[2026-11-29 02:52:13,060 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\merged.yml
+[2026-11-29 02:52:13,062 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\merged.yml
+[2026-11-29 02:52:13,070 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\merged.json
+[2026-11-29 02:52:13,072 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\merged.json
+[2026-11-29 02:52:13,073 DEBUG Engine] Add existing artifact (move=False): C:\Users\vania\.bzt-rc
+[2026-11-29 02:52:13,074 DEBUG Engine] Copying C:\Users\vania\.bzt-rc to C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\.bzt-rc
+[2026-11-29 02:52:13,077 DEBUG Engine] Add existing artifact (move=False): taurus.yml
+[2026-11-29 02:52:13,078 DEBUG Engine] Copying taurus.yml to C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\taurus.yml
+[2026-11-29 02:52:13,081 DEBUG Engine] Set PYTHONPATH to :
+	CURRENT: '' +
+	TEMP: 'C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\python-packages\3.12.3' +
+	USER: 'C:\Users\vania\.bzt\python-packages\3.12.3'
+[2026-11-29 02:52:13,081 DEBUG Engine] Content of user packages dir: []
+[2026-11-29 02:52:13,083 DEBUG Engine] OS env: OBJC_DISABLE_INITIALIZE_FORK_SAFETY=YES
+[2026-11-29 02:52:13,083 DEBUG Engine] OS env: TAURUS_ARTIFACTS_DIR=C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680
+[2026-11-29 02:52:13,083 DEBUG root] Closing log handler: C:\Users\vania\AppData\Local\Temp\bzt_dswq8t3x.log
+[2026-11-29 02:52:13,086 DEBUG root] Switched writing logs to C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\bzt.log
+[2026-11-29 02:52:13,087 DEBUG root] Linting config
+[2026-11-29 02:52:13,089 INFO Engine] Preparing...
+[2026-11-29 02:52:13,090 DEBUG Engine] Module config: consolidator {'class': 'bzt.modules.aggregator.ConsolidatingAggregator'}
+[2026-11-29 02:52:13,091 DEBUG root] Importing module: bzt.modules.aggregator
+[2026-11-29 02:52:13,550 DEBUG root] Loading class: 'ConsolidatingAggregator' from <module 'bzt.modules.aggregator' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\aggregator.py'>
+[2026-11-29 02:52:13,550 DEBUG Engine.consolidator] Buffer scaling setup: percentile 95.0 from [0.0, 50.0, 90.0, 95.0, 99.0, 99.9, 100.0] selected
+[2026-11-29 02:52:13,550 DEBUG Engine] Module config: monitoring {'class': 'bzt.modules.monitoring.Monitoring'}
+[2026-11-29 02:52:13,550 DEBUG root] Importing module: bzt.modules.monitoring
+[2026-11-29 02:52:13,558 DEBUG root] Loading class: 'Monitoring' from <module 'bzt.modules.monitoring' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\monitoring.py'>
+[2026-11-29 02:52:13,558 INFO Engine.monitoring.LocalClient] Using StandardLocalMonitor for engine health monitoring
+[2026-11-29 02:52:13,558 DEBUG Engine] Module config: local {'class': 'bzt.modules.provisioning.Local'}
+[2026-11-29 02:52:13,559 DEBUG root] Importing module: bzt.modules.provisioning
+[2026-11-29 02:52:13,559 DEBUG root] Loading class: 'Local' from <module 'bzt.modules.provisioning' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\provisioning.py'>
+[2026-11-29 02:52:13,559 DEBUG Engine] Module config: jmeter {'class': 'bzt.modules.jmeter.JMeterExecutor', 'protocol-handlers': {'http': 'bzt.jmx.http.HTTPProtocolHandler', 'mqtt': 'bzt.jmx.mqtt.MQTTProtocolHandler', 'grpc': 'bzt.jmx.grpc.GRPCProtocolHandler'}, 'plugins': ['jpgc-casutg', 'jpgc-dummy', 'jpgc-ffw', 'jpgc-fifo', 'jpgc-functions', 'jpgc-json', 'jpgc-perfmon', 'jpgc-prmctl', 'jpgc-tst'], 'properties': {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': ''}}
+[2026-11-29 02:52:13,559 DEBUG root] Importing module: bzt.modules.jmeter
+[2026-11-29 02:52:13,608 DEBUG root] Loading class: 'JMeterExecutor' from <module 'bzt.modules.jmeter' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\jmeter.py'>
+[2026-11-29 02:52:13,608 DEBUG Engine.local] Preparing executor: jmeter/2264157532144
+[2026-11-29 02:52:13,608 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter.log
+[2026-11-29 02:52:13,610 DEBUG Engine.jmeter] Checking if port 4445 is free
+[2026-11-29 02:52:13,610 DEBUG Engine.jmeter] Port 4445 is free
+[2026-11-29 02:52:13,610 DEBUG Engine.jmeter] Using port 4445 for management
+[2026-11-29 02:52:13,610 DEBUG Engine.jmeter] Getting Jmeter version.
+[2026-11-29 02:52:13,610 DEBUG Engine.jmeter] Autodetect version is enabled
+[2026-11-29 02:52:13,610 DEBUG Engine.jmeter] JMeter version: 5.5
+[2026-11-29 02:52:13,611 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\requests.jmx
+[2026-11-29 02:52:13,611 DEBUG root] Importing module: bzt.jmx.http
+[2026-11-29 02:52:13,616 DEBUG root] Loading class: 'HTTPProtocolHandler' from <module 'bzt.jmx.http' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\http.py'>
+[2026-11-29 02:52:13,616 DEBUG root] Importing module: bzt.jmx.mqtt
+[2026-11-29 02:52:13,619 DEBUG root] Loading class: 'MQTTProtocolHandler' from <module 'bzt.jmx.mqtt' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\mqtt.py'>
+[2026-11-29 02:52:13,619 DEBUG root] Importing module: bzt.jmx.grpc
+[2026-11-29 02:52:13,622 DEBUG root] Loading class: 'GRPCProtocolHandler' from <module 'bzt.jmx.grpc' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\grpc.py'>
+[2026-11-29 02:52:13,623 DEBUG JMeterScenarioBuilder] Saving JMX to: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\requests.jmx
+[2026-11-29 02:52:13,624 DEBUG Engine.jmeter] Additional system properties {'sun.net.inetaddr.ttl': 0}
+[2026-11-29 02:52:13,626 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\system.properties
+[2026-11-29 02:52:13,627 DEBUG Engine.jmeter] Additional properties: {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': '', 'jmeterengine.nongui.port': 4445, 'jmeterengine.nongui.maxport': 4445, 'jmeter.save.saveservice.timestamp_format': 'ms', 'sampleresult.default.encoding': 'UTF-8', 'user.classpath': 'C:/Users/vania/Cuidarte/performance/2026-11-29_02-52-13.037680;C:/Users/vania/Cuidarte/performance/2026-11-29_02-52-13.037680'}
+[2026-11-29 02:52:13,627 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-bzt.properties
+[2026-11-29 02:52:13,628 DEBUG Engine.jmeter.JavaVM] Trying JavaVM: ['java', '-version']
+[2026-11-29 02:52:13,630 DEBUG root] Executing shell: ['java', '-version'] at .
+[2026-11-29 02:52:13,829 DEBUG Engine.jmeter.JavaVM] JavaVM output: java version "22.0.2" 2024-07-16
+Java(TM) SE Runtime Environment (build 22.0.2+9-70)
+Java HotSpot(TM) 64-Bit Server VM (build 22.0.2+9-70, mixed mode, sharing)
+
+[2026-11-29 02:52:13,830 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-11-29 02:52:13,830 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is not present
+[2026-11-29 02:52:13,832 DEBUG Engine.jmeter.TclLibrary] Tcl directory was found: C:\Users\vania\AppData\Local\Programs\Python\Python312\tcl\tcl8.6
+[2026-11-29 02:52:13,832 DEBUG Engine.jmeter.TclLibrary] Setting environment TCL_LIBRARY=C:\Users\vania\AppData\Local\Programs\Python\Python312\tcl\tcl8.6
+[2026-11-29 02:52:13,832 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-11-29 02:52:13,832 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is present
+[2026-11-29 02:52:13,832 DEBUG Engine.jmeter.JMeter] Trying JMeter..
+[2026-11-29 02:52:13,832 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-j', 'C:\\Users\\vania\\AppData\\Local\\Temp\\jmeterelcdrc7llog', '--version'] at .
+[2026-11-29 02:52:15,136 DEBUG urllib3.connectionpool] https://gettaurus.org:443 "GET /updates/?version=1.17.4&installID=windows-14d424e26a68 HTTP/1.1" 200 40
+[2026-11-29 02:52:15,136 DEBUG Engine] Taurus updates info: "{'latest': '1.17.4', 'needsUpgrade': False}"
+[2026-11-29 02:52:15,136 DEBUG Engine] Installation is up-to-date
+[2026-11-29 02:52:20,380 DEBUG Engine.jmeter.JMeter] JMeter check:     _    ____   _    ____ _   _ _____       _ __  __ _____ _____ _____ ____
+   / \  |  _ \ / \  / ___| | | | ____|     | |  \/  | ____|_   _| ____|  _ \
+  / _ \ | |_) / _ \| |   | |_| |  _|    _  | | |\/| |  _|   | | |  _| | |_) |
+ / ___ \|  __/ ___ \ |___|  _  | |___  | |_| | |  | | |___  | | | |___|  _ <
+/_/   \_\_| /_/   \_\____|_| |_|_____|  \___/|_|  |_|_____| |_| |_____|_| \_\ 5.5
+
+Copyright (c) 1999-2022 The Apache Software Foundation
+
+ / 
+[2026-11-29 02:52:20,386 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl
+[2026-11-29 02:52:20,386 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\error.jtl
+[2026-11-29 02:52:20,388 DEBUG Engine.jmeter.LoadSettingsProcessor] Load: LoadSpec(concurrency=50, throughput=None, ramp_up=10.0, hold=30.0, iterations=0, duration=40.0, steps=None)
+[2026-11-29 02:52:20,390 DEBUG Engine.jmeter.LoadSettingsProcessor.ThreadGroupHandler] Converting ThreadGroup (crud_simple) to ConcurrencyThreadGroup and apply load parameters
+[2026-11-29 02:52:20,390 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests.jmx
+[2026-11-29 02:52:20,390 DEBUG JMX] Saving JMX to: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests.jmx
+[2026-11-29 02:52:20,394 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\PluginsManagerCMD.bat', 'install-for-jmx', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\modified_requests.jmx'] at .
+[2026-11-29 02:52:24,490 DEBUG Engine.jmeter.JMeter] Try to detect plugins for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests.jmx
+2026-11-29 02:52:22,156 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
+2026-11-29 02:52:22,300 INFO o.j.r.JARSourceHTTP: Found cached repo
+2026-11-29 02:52:22,623 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
+2026-11-29 02:52:22,626 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests.jmx
+2026-11-29 02:52:23,052 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-29 02:52:23,073 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-29 02:52:23,078 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-29 02:52:23,154 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-11-29 02:52:23,159 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-11-29 02:52:23,193 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:23,194 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:23,194 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:23,194 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:23,194 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-29 02:52:23,194 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-29 02:52:23,382 INFO o.j.r.PluginManager: Finishing without changes
+
+
+[2026-11-29 02:52:24,491 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter.out
+[2026-11-29 02:52:24,491 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter.err
+[2026-11-29 02:52:24,493 DEBUG Engine.local] Preparing executor: jmeter/2264548672192
+[2026-11-29 02:52:24,494 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-1.log
+[2026-11-29 02:52:24,494 DEBUG Engine.jmeter] Checking if port 4446 is free
+[2026-11-29 02:52:24,494 DEBUG Engine.jmeter] Port 4446 is free
+[2026-11-29 02:52:24,494 DEBUG Engine.jmeter] Using port 4446 for management
+[2026-11-29 02:52:24,496 DEBUG Engine.jmeter] Getting Jmeter version.
+[2026-11-29 02:52:24,496 DEBUG Engine.jmeter] Autodetect version is enabled
+[2026-11-29 02:52:24,496 DEBUG Engine.jmeter] JMeter version: 5.5
+[2026-11-29 02:52:24,496 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\requests-1.jmx
+[2026-11-29 02:52:24,496 DEBUG root] Importing module: bzt.jmx.http
+[2026-11-29 02:52:24,496 DEBUG root] Loading class: 'HTTPProtocolHandler' from <module 'bzt.jmx.http' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\http.py'>
+[2026-11-29 02:52:24,496 DEBUG root] Importing module: bzt.jmx.mqtt
+[2026-11-29 02:52:24,496 DEBUG root] Loading class: 'MQTTProtocolHandler' from <module 'bzt.jmx.mqtt' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\mqtt.py'>
+[2026-11-29 02:52:24,496 DEBUG root] Importing module: bzt.jmx.grpc
+[2026-11-29 02:52:24,496 DEBUG root] Loading class: 'GRPCProtocolHandler' from <module 'bzt.jmx.grpc' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\grpc.py'>
+[2026-11-29 02:52:24,557 DEBUG JMeterScenarioBuilder] Saving JMX to: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\requests-1.jmx
+[2026-11-29 02:52:24,559 DEBUG Engine.jmeter] Additional system properties {'sun.net.inetaddr.ttl': 0}
+[2026-11-29 02:52:24,559 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\system-1.properties
+[2026-11-29 02:52:24,560 DEBUG Engine.jmeter] Additional properties: {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': '', 'jmeterengine.nongui.port': 4446, 'jmeterengine.nongui.maxport': 4446, 'jmeter.save.saveservice.timestamp_format': 'ms', 'sampleresult.default.encoding': 'UTF-8', 'user.classpath': 'C:/Users/vania/Cuidarte/performance/2026-11-29_02-52-13.037680;C:/Users/vania/Cuidarte/performance/2026-11-29_02-52-13.037680'}
+[2026-11-29 02:52:24,561 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-bzt-1.properties
+[2026-11-29 02:52:24,563 DEBUG Engine.jmeter.JavaVM] Trying JavaVM: ['java', '-version']
+[2026-11-29 02:52:24,563 DEBUG root] Executing shell: ['java', '-version'] at .
+[2026-11-29 02:52:24,731 DEBUG Engine.jmeter.JavaVM] JavaVM output: java version "22.0.2" 2024-07-16
+Java(TM) SE Runtime Environment (build 22.0.2+9-70)
+Java HotSpot(TM) 64-Bit Server VM (build 22.0.2+9-70, mixed mode, sharing)
+
+[2026-11-29 02:52:24,732 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-11-29 02:52:24,732 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is present
+[2026-11-29 02:52:24,732 DEBUG Engine.jmeter.JMeter] Trying JMeter..
+[2026-11-29 02:52:24,733 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-j', 'C:\\Users\\vania\\AppData\\Local\\Temp\\jmeteri_sbk7mglog', '--version'] at .
+[2026-11-29 02:52:31,545 DEBUG Engine.jmeter.JMeter] JMeter check:     _    ____   _    ____ _   _ _____       _ __  __ _____ _____ _____ ____
+   / \  |  _ \ / \  / ___| | | | ____|     | |  \/  | ____|_   _| ____|  _ \
+  / _ \ | |_) / _ \| |   | |_| |  _|    _  | | |\/| |  _|   | | |  _| | |_) |
+ / ___ \|  __/ ___ \ |___|  _  | |___  | |_| | |  | | |___  | | | |___|  _ <
+/_/   \_\_| /_/   \_\____|_| |_|_____|  \___/|_|  |_|_____| |_| |_____|_| \_\ 5.5
+
+Copyright (c) 1999-2022 The Apache Software Foundation
+
+ / 
+[2026-11-29 02:52:31,559 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl
+[2026-11-29 02:52:31,561 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\error-1.jtl
+[2026-11-29 02:52:31,561 DEBUG Engine.jmeter.LoadSettingsProcessor] Load: LoadSpec(concurrency=20, throughput=None, ramp_up=10.0, hold=30.0, iterations=0, duration=40.0, steps=None)
+[2026-11-29 02:52:31,562 DEBUG Engine.jmeter.LoadSettingsProcessor.ThreadGroupHandler] Converting ThreadGroup (documentos) to ConcurrencyThreadGroup and apply load parameters
+[2026-11-29 02:52:31,562 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-1.jmx
+[2026-11-29 02:52:31,562 DEBUG JMX] Saving JMX to: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-1.jmx
+[2026-11-29 02:52:31,566 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\PluginsManagerCMD.bat', 'install-for-jmx', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\modified_requests-1.jmx'] at .
+[2026-11-29 02:52:35,094 DEBUG Engine.jmeter.JMeter] Try to detect plugins for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-1.jmx
+2026-11-29 02:52:32,868 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
+2026-11-29 02:52:32,982 INFO o.j.r.JARSourceHTTP: Found cached repo
+2026-11-29 02:52:33,334 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
+2026-11-29 02:52:33,338 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-1.jmx
+2026-11-29 02:52:33,764 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-29 02:52:33,780 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-29 02:52:33,786 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-29 02:52:33,828 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-11-29 02:52:33,833 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-11-29 02:52:33,862 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:33,862 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:33,862 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:33,863 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:33,863 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-29 02:52:33,863 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-29 02:52:33,965 INFO o.j.r.PluginManager: Finishing without changes
+
+
+[2026-11-29 02:52:35,095 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-1.out
+[2026-11-29 02:52:35,095 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-1.err
+[2026-11-29 02:52:35,097 DEBUG Engine.local] Preparing executor: jmeter/2264548674880
+[2026-11-29 02:52:35,098 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-2.log
+[2026-11-29 02:52:35,099 DEBUG Engine.jmeter] Checking if port 4447 is free
+[2026-11-29 02:52:35,099 DEBUG Engine.jmeter] Port 4447 is free
+[2026-11-29 02:52:35,099 DEBUG Engine.jmeter] Using port 4447 for management
+[2026-11-29 02:52:35,099 DEBUG Engine.jmeter] Getting Jmeter version.
+[2026-11-29 02:52:35,099 DEBUG Engine.jmeter] Autodetect version is enabled
+[2026-11-29 02:52:35,099 DEBUG Engine.jmeter] JMeter version: 5.5
+[2026-11-29 02:52:35,100 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\requests-2.jmx
+[2026-11-29 02:52:35,100 DEBUG root] Importing module: bzt.jmx.http
+[2026-11-29 02:52:35,100 DEBUG root] Loading class: 'HTTPProtocolHandler' from <module 'bzt.jmx.http' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\http.py'>
+[2026-11-29 02:52:35,100 DEBUG root] Importing module: bzt.jmx.mqtt
+[2026-11-29 02:52:35,100 DEBUG root] Loading class: 'MQTTProtocolHandler' from <module 'bzt.jmx.mqtt' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\mqtt.py'>
+[2026-11-29 02:52:35,100 DEBUG root] Importing module: bzt.jmx.grpc
+[2026-11-29 02:52:35,100 DEBUG root] Loading class: 'GRPCProtocolHandler' from <module 'bzt.jmx.grpc' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\jmx\\grpc.py'>
+[2026-11-29 02:52:35,100 DEBUG JMeterScenarioBuilder] Saving JMX to: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\requests-2.jmx
+[2026-11-29 02:52:35,103 DEBUG Engine.jmeter] Additional system properties {'sun.net.inetaddr.ttl': 0}
+[2026-11-29 02:52:35,103 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\system-2.properties
+[2026-11-29 02:52:35,103 DEBUG Engine.jmeter] Additional properties: {'jmeter.save.saveservice.autoflush': 'true', 'jmeter.save.saveservice.connect_time': 'true', 'jmeterengine.force.system.exit': 'true', 'summariser.name': '', 'jmeterengine.nongui.port': 4447, 'jmeterengine.nongui.maxport': 4447, 'jmeter.save.saveservice.timestamp_format': 'ms', 'sampleresult.default.encoding': 'UTF-8', 'user.classpath': 'C:/Users/vania/Cuidarte/performance/2026-11-29_02-52-13.037680;C:/Users/vania/Cuidarte/performance/2026-11-29_02-52-13.037680'}
+[2026-11-29 02:52:35,103 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-bzt-2.properties
+[2026-11-29 02:52:35,105 DEBUG Engine.jmeter.JavaVM] Trying JavaVM: ['java', '-version']
+[2026-11-29 02:52:35,105 DEBUG root] Executing shell: ['java', '-version'] at .
+[2026-11-29 02:52:35,243 DEBUG Engine.jmeter.JavaVM] JavaVM output: java version "22.0.2" 2024-07-16
+Java(TM) SE Runtime Environment (build 22.0.2+9-70)
+Java HotSpot(TM) 64-Bit Server VM (build 22.0.2+9-70, mixed mode, sharing)
+
+[2026-11-29 02:52:35,243 DEBUG Engine.jmeter.TclLibrary] Checking if TCL_LIBRARY variable is present in environment
+[2026-11-29 02:52:35,243 DEBUG Engine.jmeter.TclLibrary] TCL_LIBRARY environment variable is present
+[2026-11-29 02:52:35,243 DEBUG Engine.jmeter.JMeter] Trying JMeter..
+[2026-11-29 02:52:35,245 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-j', 'C:\\Users\\vania\\AppData\\Local\\Temp\\jmeter5zkvy9x0log', '--version'] at .
+[2026-11-29 02:52:41,733 DEBUG Engine.jmeter.JMeter] JMeter check:     _    ____   _    ____ _   _ _____       _ __  __ _____ _____ _____ ____
+   / \  |  _ \ / \  / ___| | | | ____|     | |  \/  | ____|_   _| ____|  _ \
+  / _ \ | |_) / _ \| |   | |_| |  _|    _  | | |\/| |  _|   | | |  _| | |_) |
+ / ___ \|  __/ ___ \ |___|  _  | |___  | |_| | |  | | |___  | | | |___|  _ <
+/_/   \_\_| /_/   \_\____|_| |_|_____|  \___/|_|  |_|_____| |_| |_____|_| \_\ 5.5
+
+Copyright (c) 1999-2022 The Apache Software Foundation
+
+ / 
+[2026-11-29 02:52:41,740 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-2.jtl
+[2026-11-29 02:52:41,741 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\error-2.jtl
+[2026-11-29 02:52:41,742 DEBUG Engine.jmeter.LoadSettingsProcessor] Load: LoadSpec(concurrency=200, throughput=None, ramp_up=60.0, hold=60.0, iterations=0, duration=120.0, steps=None)
+[2026-11-29 02:52:41,744 DEBUG Engine.jmeter.LoadSettingsProcessor.ThreadGroupHandler] Converting ThreadGroup (estres_200) to ConcurrencyThreadGroup and apply load parameters
+[2026-11-29 02:52:41,744 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-2.jmx
+[2026-11-29 02:52:41,744 DEBUG JMX] Saving JMX to: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-2.jmx
+[2026-11-29 02:52:41,747 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\PluginsManagerCMD.bat', 'install-for-jmx', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\modified_requests-2.jmx'] at .
+[2026-11-29 02:52:45,600 DEBUG Engine.jmeter.JMeter] Try to detect plugins for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-2.jmx
+2026-11-29 02:52:43,273 INFO o.j.r.PluginManagerCMD: Command is: install-for-jmx
+2026-11-29 02:52:43,403 INFO o.j.r.JARSourceHTTP: Found cached repo
+2026-11-29 02:52:43,755 INFO o.j.r.PluginManager: Plugins Status: [jpgc-functions=2.2, jpgc-casutg=3.1.1, jpgc-dummy=0.4, jpgc-ffw=2.0, jpgc-fifo=0.2, jpgc-json=2.7, jpgc-prmctl=0.4, jpgc-perfmon=2.1, jpgc-plugins-manager=1.11, jpgc-tst=2.6, jmeter-core=5.5, jmeter-ftp=5.5, jmeter-http=5.5, jmeter-jdbc=5.5, jmeter-jms=5.5, jmeter-junit=5.5, jmeter-java=5.5, jmeter-ldap=5.5, jmeter-mail=5.5, jmeter-mongodb=5.5, jmeter-native=5.5, jmeter-tcp=5.5, jmeter-components=5.5]
+2026-11-29 02:52:43,756 INFO o.j.r.PluginManagerCMD: Params line is: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-2.jmx
+2026-11-29 02:52:44,206 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-11-29 02:52:44,228 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-11-29 02:52:44,238 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-11-29 02:52:44,303 INFO o.a.j.p.h.c.CacheManager: Will only cache the following methods: [GET]
+2026-11-29 02:52:44,309 INFO o.a.j.p.h.c.CookieManager: Settings: Delete null: true Check: true Allow variable: true Save: false Prefix: COOKIE_
+2026-11-29 02:52:44,345 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:44,345 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:44,347 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:44,347 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-11-29 02:52:44,347 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-11-29 02:52:44,347 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-11-29 02:52:44,474 INFO o.j.r.PluginManager: Finishing without changes
+
+
+[2026-11-29 02:52:45,601 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-2.out
+[2026-11-29 02:52:45,601 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\jmeter-2.err
+[2026-11-29 02:52:45,602 DEBUG Engine] Module config: final-stats {'class': 'bzt.modules.reporting.FinalStatus'}
+[2026-11-29 02:52:45,602 DEBUG root] Importing module: bzt.modules.reporting
+[2026-11-29 02:52:45,660 DEBUG root] Loading class: 'FinalStatus' from <module 'bzt.modules.reporting' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\reporting.py'>
+[2026-11-29 02:52:45,660 DEBUG Engine] Module config: console {'class': 'bzt.modules.console.ConsoleStatusReporter'}
+[2026-11-29 02:52:45,660 DEBUG root] Importing module: bzt.modules.console
+[2026-11-29 02:52:45,660 DEBUG root] Loading class: 'ConsoleStatusReporter' from <module 'bzt.modules.console' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\console.py'>
+[2026-11-29 02:52:45,660 DEBUG Engine] Module config: passfail {'class': 'bzt.modules.passfail.PassFailStatus'}
+[2026-11-29 02:52:45,660 DEBUG root] Importing module: bzt.modules.passfail
+[2026-11-29 02:52:45,660 DEBUG root] Loading class: 'PassFailStatus' from <module 'bzt.modules.passfail' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-11-29 02:52:45,660 DEBUG Engine.console] Can't use 'console' screen, trying 'gui'
+[2026-11-29 02:52:45,665 DEBUG root] Importing module: bzt.modules.passfail
+[2026-11-29 02:52:45,665 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-11-29 02:52:45,665 DEBUG root] Importing module: bzt.modules.passfail
+[2026-11-29 02:52:45,665 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-11-29 02:52:45,665 DEBUG root] Importing module: bzt.modules.passfail
+[2026-11-29 02:52:45,665 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-11-29 02:52:45,665 DEBUG root] Importing module: bzt.modules.passfail
+[2026-11-29 02:52:45,665 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-11-29 02:52:45,665 DEBUG root] Importing module: bzt.modules.passfail
+[2026-11-29 02:52:45,665 DEBUG root] Loading class: 'DataCriterion' from <module 'bzt.modules.passfail' from 'C:\\Users\\vania\\bzt-venv\\Lib\\site-packages\\bzt\\modules\\passfail.py'>
+[2026-11-29 02:52:45,666 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.yml
+[2026-11-29 02:52:45,685 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.json
+[2026-11-29 02:52:45,685 INFO Engine] Starting...
+[2026-11-29 02:52:45,686 DEBUG Engine] Startup <bzt.modules.monitoring.Monitoring object at 0x0000020F416E4110>
+[2026-11-29 02:52:45,686 DEBUG Engine] Startup <bzt.modules.aggregator.ConsolidatingAggregator object at 0x0000020F2A4E3A40>
+[2026-11-29 02:52:45,686 DEBUG Engine] Startup <bzt.modules.reporting.FinalStatus object at 0x0000020F29F0FEC0>
+[2026-11-29 02:52:45,686 DEBUG Engine] Startup <bzt.modules.console.ConsoleStatusReporter object at 0x0000020F41AB9160>
+[2026-11-29 02:52:45,686 INFO Engine.console] Waiting for results...
+[2026-11-29 02:52:45,687 DEBUG Engine] Startup <bzt.modules.reporting.FinalStatus object at 0x0000020F41AFD3A0>
+[2026-11-29 02:52:45,687 DEBUG Engine] Startup <bzt.modules.passfail.PassFailStatus object at 0x0000020F41AB9550>
+[2026-11-29 02:52:45,687 DEBUG Engine] Startup <bzt.modules.provisioning.Local object at 0x0000020F417A3D10>
+[2026-11-29 02:52:45,687 DEBUG Engine.local] Delay setup for jmeter/crud_simple: 0(start-at) + 0(delay) = 0
+[2026-11-29 02:52:45,687 DEBUG Engine.local] Delay setup for jmeter/documentos: 0(start-at) + 50.0(delay) = 50.0
+[2026-11-29 02:52:45,687 DEBUG Engine.local] Delay setup for jmeter/estres_200: 0(start-at) + 100.0(delay) = 100.0
+[2026-11-29 02:52:45,689 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.yml
+[2026-11-29 02:52:45,707 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.json
+[2026-11-29 02:52:45,708 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:45,708 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:45,708 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\GRACEFUL
+[2026-11-29 02:52:45,708 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-t', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\modified_requests.jmx', '-j', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\jmeter.log', '-q', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\jmeter-bzt.properties', '-n', '-S', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\system.properties'] at C:\Users\vania\Cuidarte\performance
+[2026-11-29 02:52:45,722 DEBUG Engine.local] Starting execution: jmeter/crud_simple, rest of available slots: 9223372036854775806
+[2026-11-29 02:52:45,722 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:45,722 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:45,722 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:45,722 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:45,722 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:45,979 INFO Engine.console] Did not mute console logging
+[2026-11-29 02:52:46,177 INFO Engine.console] Waiting for finish...
+[2026-11-29 02:52:46,709 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:46,709 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:46,709 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:46,709 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:47,711 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:47,711 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:47,711 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:47,711 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:48,713 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:48,714 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:48,714 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:48,714 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:49,713 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:49,713 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:49,713 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:49,713 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:50,714 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:50,714 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:50,714 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:50,715 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:51,715 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:51,715 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:51,715 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:51,715 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:52,715 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:52,715 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:52,715 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:52,715 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:53,717 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:53,717 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:53,717 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:53,717 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:54,718 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:54,718 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:54,718 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:54,718 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:55,720 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:55,720 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:55,720 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:55,720 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:56,721 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:56,721 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:56,721 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:56,721 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:57,722 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:57,722 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:57,722 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:57,722 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:58,722 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:58,722 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:58,722 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:58,722 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:58,735 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 10s
+[2026-11-29 02:52:59,723 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:59,723 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:52:59,723 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:52:59,723 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:00,724 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:00,725 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:00,725 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:00,725 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:01,725 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:01,725 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:01,725 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:01,725 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:02,725 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:02,725 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:02,725 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:02,725 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:03,726 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:03,727 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:03,727 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:03,727 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:04,728 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:04,728 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:04,728 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:04,728 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:05,729 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:05,729 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:05,729 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:05,729 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:06,730 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:06,730 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:06,730 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:06,730 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:07,731 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:07,731 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:07,731 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:07,731 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:08,732 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:08,732 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:08,732 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:08,732 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:09,733 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:09,733 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:09,733 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:09,733 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:10,734 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:10,734 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:10,734 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:10,734 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:11,735 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:11,736 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:11,736 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:11,736 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:12,737 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:12,737 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:12,737 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:12,737 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:13,737 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:13,737 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:13,737 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:13,737 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:14,738 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:14,738 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:14,738 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:14,738 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:15,739 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:15,739 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:15,739 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:15,739 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:16,740 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:16,740 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:16,740 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:16,740 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:17,741 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:17,741 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:17,741 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:17,741 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:17,773 WARNING Engine.passfail] Alert: avg-rt>300ms for 10 sec
+[2026-11-29 02:53:18,741 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:18,741 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:18,741 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:18,741 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:19,742 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:19,742 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:19,742 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:19,742 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:19,775 WARNING Engine.passfail] Alert: avg-rt>300ms for 10 sec
+[2026-11-29 02:53:20,743 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:20,743 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:20,743 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:20,743 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:21,743 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:21,743 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:21,744 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:21,744 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:22,744 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:22,744 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:22,744 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:22,744 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:23,746 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:23,746 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:23,746 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:23,746 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:24,747 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:24,747 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:24,747 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:24,747 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:25,748 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:25,748 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:25,748 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:25,748 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:26,750 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:26,750 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:26,750 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:26,751 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:27,752 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:27,752 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:27,752 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:27,752 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:28,753 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:28,753 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:28,754 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:28,754 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:29,755 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:29,755 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:29,755 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:29,755 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:30,756 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:30,756 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:30,756 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:30,756 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:31,757 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:31,757 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:31,758 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:31,758 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:32,759 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:32,759 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:32,759 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:32,759 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:33,759 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:33,759 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:33,759 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:33,759 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:34,760 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:34,761 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:34,761 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:34,761 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:35,762 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:35,762 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\GRACEFUL-1
+[2026-11-29 02:53:35,763 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-t', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\modified_requests-1.jmx', '-j', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\jmeter-1.log', '-q', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\jmeter-bzt-1.properties', '-n', '-S', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\system-1.properties'] at C:\Users\vania\Cuidarte\performance
+[2026-11-29 02:53:35,778 DEBUG Engine.local] Starting execution: jmeter/documentos, rest of available slots: 9223372036854775805
+[2026-11-29 02:53:35,778 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:35,779 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:35,779 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:36,762 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:36,762 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:37,763 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:37,763 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:38,765 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:38,765 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:39,766 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:39,766 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:40,767 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:40,767 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:41,767 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:41,768 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:42,769 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:42,769 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:43,771 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:43,771 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:44,772 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:44,772 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:45,773 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:45,773 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:46,774 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:46,774 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:47,774 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:47,774 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:48,775 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:48,775 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:49,775 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:49,775 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:49,789 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 10s
+[2026-11-29 02:53:50,777 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:50,777 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:51,777 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:51,777 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:52,778 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:52,778 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:53,779 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:53,779 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:54,780 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:54,781 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:55,782 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:55,782 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:56,782 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:56,782 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:57,784 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:57,784 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:58,785 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:58,785 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:53:59,786 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:53:59,786 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:00,786 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:00,786 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:01,788 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:01,788 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:02,789 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:02,789 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:03,790 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:03,790 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:04,792 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:04,792 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:05,793 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:05,793 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:06,794 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:06,794 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:07,794 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:07,794 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:08,795 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:08,795 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:09,796 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:09,796 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:10,798 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:10,799 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:11,799 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:11,800 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:12,801 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:12,801 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:13,802 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:13,802 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:14,803 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:14,803 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:15,803 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:15,803 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:16,804 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:16,805 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:17,806 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:17,806 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:18,808 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:18,809 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:19,809 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:19,809 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:20,810 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:20,810 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:21,811 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:21,811 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:22,813 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:22,813 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:23,814 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:23,815 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:24,814 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:24,814 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:25,815 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:54:25,816 DEBUG Engine] New artifact filename: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\GRACEFUL-2
+[2026-11-29 02:54:25,816 DEBUG root] Executing shell: ['C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat', '-t', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\modified_requests-2.jmx', '-j', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\jmeter-2.log', '-q', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\jmeter-bzt-2.properties', '-n', '-S', 'C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680\\system-2.properties'] at C:\Users\vania\Cuidarte\performance
+[2026-11-29 02:54:25,831 DEBUG Engine.local] Starting execution: jmeter/estres_200, rest of available slots: 9223372036854775805
+[2026-11-29 02:54:25,831 DEBUG root] Leveling down log file verbosity to INFO, use -v option to have DEBUG messages enabled
+[2026-11-29 02:54:39,840 INFO Engine.jmeter.JTLReader] Changed data analysis delay to 10s
+[2026-11-29 02:56:39,998 WARNING Engine] Please wait for graceful shutdown...
+[2026-11-29 02:56:39,998 DEBUG root] Leveled up log file verbosity
+[2026-11-29 02:56:39,998 INFO Engine] Shutting down...
+[2026-11-29 02:56:39,999 DEBUG Engine] Current stop reason: None
+[2026-11-29 02:56:40,000 DEBUG Engine.local] Shutdown jmeter/crud_simple
+[2026-11-29 02:56:40,001 DEBUG Engine.local] Shutdown jmeter/documentos
+[2026-11-29 02:56:40,001 DEBUG Engine.local] Shutdown jmeter/estres_200
+[2026-11-29 02:56:40,007 DEBUG Engine.console] No logger_handler or orig_stream was detected
+[2026-11-29 02:56:40,011 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.yml
+[2026-11-29 02:56:40,031 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.json
+[2026-11-29 02:56:40,032 INFO Engine] Post-processing...
+[2026-11-29 02:56:40,032 DEBUG Engine.local] Post-process jmeter/crud_simple
+[2026-11-29 02:56:40,032 DEBUG Engine] Add existing artifact (move=True): C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests.jmx
+[2026-11-29 02:56:40,032 DEBUG Engine] No need to copy C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests.jmx
+[2026-11-29 02:56:40,032 DEBUG Engine.local] Post-process jmeter/documentos
+[2026-11-29 02:56:40,034 DEBUG Engine] Add existing artifact (move=True): C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-1.jmx
+[2026-11-29 02:56:40,034 DEBUG Engine] No need to copy C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-1.jmx
+[2026-11-29 02:56:40,034 DEBUG Engine.local] Post-process jmeter/estres_200
+[2026-11-29 02:56:40,034 DEBUG Engine] Add existing artifact (move=True): C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-2.jmx
+[2026-11-29 02:56:40,034 DEBUG Engine] No need to copy C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\modified_requests-2.jmx
+[2026-11-29 02:56:40,036 DEBUG Engine.jmeter.JTLReader] Buffer len: 10; Known errors count: 0
+[2026-11-29 02:56:40,036 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931604, 10 in buffer
+[2026-11-29 02:56:40,038 DEBUG Engine.consolidator] Putting datapoint 1795931604 into 1795931782
+[2026-11-29 02:56:40,038 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931605, 9 in buffer
+[2026-11-29 02:56:40,039 DEBUG Engine.consolidator] Putting datapoint 1795931605 into 1795931782
+[2026-11-29 02:56:40,040 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931606, 8 in buffer
+[2026-11-29 02:56:40,042 DEBUG Engine.consolidator] Putting datapoint 1795931606 into 1795931782
+[2026-11-29 02:56:40,042 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931607, 7 in buffer
+[2026-11-29 02:56:40,042 DEBUG Engine.consolidator] Putting datapoint 1795931607 into 1795931782
+[2026-11-29 02:56:40,043 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931608, 6 in buffer
+[2026-11-29 02:56:40,043 DEBUG Engine.consolidator] Putting datapoint 1795931608 into 1795931782
+[2026-11-29 02:56:40,043 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931609, 5 in buffer
+[2026-11-29 02:56:40,045 DEBUG Engine.consolidator] Putting datapoint 1795931609 into 1795931782
+[2026-11-29 02:56:40,046 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931610, 4 in buffer
+[2026-11-29 02:56:40,046 DEBUG Engine.consolidator] Putting datapoint 1795931610 into 1795931782
+[2026-11-29 02:56:40,046 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931611, 3 in buffer
+[2026-11-29 02:56:40,048 DEBUG Engine.consolidator] Putting datapoint 1795931611 into 1795931782
+[2026-11-29 02:56:40,048 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931612, 2 in buffer
+[2026-11-29 02:56:40,050 DEBUG Engine.consolidator] Putting datapoint 1795931612 into 1795931782
+[2026-11-29 02:56:40,050 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931613, 1 in buffer
+[2026-11-29 02:56:40,052 DEBUG Engine.consolidator] Putting datapoint 1795931613 into 1795931782
+[2026-11-29 02:56:40,052 DEBUG Engine.jmeter.JTLReader] Buffer len: 10; Known errors count: 0
+[2026-11-29 02:56:40,052 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931655, 10 in buffer
+[2026-11-29 02:56:40,054 DEBUG Engine.consolidator] Putting datapoint 1795931655 into 1795931782
+[2026-11-29 02:56:40,054 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931656, 9 in buffer
+[2026-11-29 02:56:40,055 DEBUG Engine.consolidator] Putting datapoint 1795931656 into 1795931782
+[2026-11-29 02:56:40,055 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931657, 8 in buffer
+[2026-11-29 02:56:40,056 DEBUG Engine.consolidator] Putting datapoint 1795931657 into 1795931782
+[2026-11-29 02:56:40,056 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931658, 7 in buffer
+[2026-11-29 02:56:40,056 DEBUG Engine.consolidator] Putting datapoint 1795931658 into 1795931782
+[2026-11-29 02:56:40,056 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931659, 6 in buffer
+[2026-11-29 02:56:40,058 DEBUG Engine.consolidator] Putting datapoint 1795931659 into 1795931782
+[2026-11-29 02:56:40,058 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931660, 5 in buffer
+[2026-11-29 02:56:40,061 DEBUG Engine.consolidator] Putting datapoint 1795931660 into 1795931782
+[2026-11-29 02:56:40,061 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931661, 4 in buffer
+[2026-11-29 02:56:40,062 DEBUG Engine.consolidator] Putting datapoint 1795931661 into 1795931782
+[2026-11-29 02:56:40,062 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931662, 3 in buffer
+[2026-11-29 02:56:40,063 DEBUG Engine.consolidator] Putting datapoint 1795931662 into 1795931782
+[2026-11-29 02:56:40,063 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931663, 2 in buffer
+[2026-11-29 02:56:40,064 DEBUG Engine.consolidator] Putting datapoint 1795931663 into 1795931782
+[2026-11-29 02:56:40,064 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931664, 1 in buffer
+[2026-11-29 02:56:40,066 DEBUG Engine.consolidator] Putting datapoint 1795931664 into 1795931782
+[2026-11-29 02:56:40,066 DEBUG Engine.jmeter.JTLReader] Buffer len: 10; Known errors count: 0
+[2026-11-29 02:56:40,066 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931784, 10 in buffer
+[2026-11-29 02:56:40,068 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931785, 9 in buffer
+[2026-11-29 02:56:40,070 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931786, 8 in buffer
+[2026-11-29 02:56:40,071 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931787, 7 in buffer
+[2026-11-29 02:56:40,072 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931788, 6 in buffer
+[2026-11-29 02:56:40,072 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931789, 5 in buffer
+[2026-11-29 02:56:40,074 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931790, 4 in buffer
+[2026-11-29 02:56:40,076 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931791, 3 in buffer
+[2026-11-29 02:56:40,077 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931792, 2 in buffer
+[2026-11-29 02:56:40,078 DEBUG Engine.jmeter.JTLReader] Aggregating: 1795931793, 1 in buffer
+[2026-11-29 02:56:40,080 DEBUG Engine.jmeter.JTLReader] Buffer len: 0; Known errors count: 0
+[2026-11-29 02:56:40,080 DEBUG Engine.jmeter.JTLReader] Buffer len: 0; Known errors count: 0
+[2026-11-29 02:56:40,081 DEBUG Engine.jmeter.JTLReader] Buffer len: 0; Known errors count: 0
+[2026-11-29 02:56:40,081 DEBUG Engine.consolidator] Consolidator buffer[12]: dict_keys([1795931782, 1795931783, 1795931784, 1795931785, 1795931786, 1795931787, 1795931788, 1795931789, 1795931790, 1795931791, 1795931792, 1795931793])
+[2026-11-29 02:56:40,082 DEBUG Engine.consolidator] Merging into 1795931782
+[2026-11-29 02:56:40,082 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,083 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,083 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,085 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,085 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,085 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,086 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,086 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,086 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,088 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,089 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,089 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,091 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,091 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,093 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,093 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,094 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,094 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,095 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,095 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,095 DEBUG Engine.consolidator] Merging 1795931782
+[2026-11-29 02:56:40,116 DEBUG Engine.passfail] 1795931782 Failed: avg-rt>300ms for 207 sec: True
+[2026-11-29 02:56:40,116 DEBUG Engine.passfail] 1795931782 Failed: avg-rt>300ms for 205 sec: True
+[2026-11-29 02:56:40,116 DEBUG Engine.passfail] 1795931782 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,116 DEBUG Engine.passfail] 1795931782 Alert: avg-rt>10s for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,116 DEBUG Engine.passfail] 1795931782 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,116 DEBUG Engine.consolidator] Processed datapoint: 1795931782/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,116 DEBUG Engine.consolidator] Merging into 1795931783
+[2026-11-29 02:56:40,116 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,116 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,116 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,137 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,137 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,137 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,137 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,137 DEBUG Engine.passfail] 1795931783 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,139 DEBUG Engine.consolidator] Processed datapoint: 1795931783/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,139 DEBUG Engine.consolidator] Merging into 1795931784
+[2026-11-29 02:56:40,139 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,139 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,139 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,167 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,167 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,167 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,167 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,167 DEBUG Engine.passfail] 1795931784 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,168 DEBUG Engine.consolidator] Processed datapoint: 1795931784/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,168 DEBUG Engine.consolidator] Merging into 1795931785
+[2026-11-29 02:56:40,168 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,168 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,168 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,195 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,196 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,196 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,196 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,196 DEBUG Engine.passfail] 1795931785 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,196 DEBUG Engine.consolidator] Processed datapoint: 1795931785/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,196 DEBUG Engine.consolidator] Merging into 1795931786
+[2026-11-29 02:56:40,196 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,196 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,197 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,219 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,219 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,219 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,219 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,219 DEBUG Engine.passfail] 1795931786 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,220 DEBUG Engine.consolidator] Processed datapoint: 1795931786/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,220 DEBUG Engine.consolidator] Merging into 1795931787
+[2026-11-29 02:56:40,220 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,220 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,220 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,240 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,240 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,240 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,240 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,240 DEBUG Engine.passfail] 1795931787 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,240 DEBUG Engine.consolidator] Processed datapoint: 1795931787/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,240 DEBUG Engine.consolidator] Merging into 1795931788
+[2026-11-29 02:56:40,240 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,241 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,241 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,259 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,259 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,259 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,259 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,259 DEBUG Engine.passfail] 1795931788 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,259 DEBUG Engine.consolidator] Processed datapoint: 1795931788/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,259 DEBUG Engine.consolidator] Merging into 1795931789
+[2026-11-29 02:56:40,259 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,259 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,259 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,278 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,278 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,278 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,278 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,278 DEBUG Engine.passfail] 1795931789 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,278 DEBUG Engine.consolidator] Processed datapoint: 1795931789/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,278 DEBUG Engine.consolidator] Merging into 1795931790
+[2026-11-29 02:56:40,278 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,278 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,278 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,298 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,298 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,298 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,298 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,298 DEBUG Engine.passfail] 1795931790 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,298 DEBUG Engine.consolidator] Processed datapoint: 1795931790/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,298 DEBUG Engine.consolidator] Merging into 1795931791
+[2026-11-29 02:56:40,298 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,298 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,298 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,318 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,318 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,318 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,318 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,318 DEBUG Engine.passfail] 1795931791 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,318 DEBUG Engine.consolidator] Processed datapoint: 1795931791/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,318 DEBUG Engine.consolidator] Merging into 1795931792
+[2026-11-29 02:56:40,318 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,318 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,318 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,338 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,338 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,338 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,338 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,338 DEBUG Engine.passfail] 1795931792 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,338 DEBUG Engine.consolidator] Processed datapoint: 1795931792/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,338 DEBUG Engine.consolidator] Merging into 1795931793
+[2026-11-29 02:56:40,338 DEBUG Engine.consolidator] Bypassing consolidation because of single result
+[2026-11-29 02:56:40,338 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi.jtl@2264549094512
+[2026-11-29 02:56:40,338 DEBUG Engine.consolidator] Adding sticky concurrency for C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\kpi-1.jtl@2264549404608
+[2026-11-29 02:56:40,358 DEBUG Engine.passfail] No label CRUD_listar_pacientes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,358 DEBUG Engine.passfail] No label CRUD_listar_examenes in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,358 DEBUG Engine.passfail] No label Subir_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,358 DEBUG Engine.passfail] No label Descargar_documento in dict_keys(['Estres_listar_pacientes', ''])
+[2026-11-29 02:56:40,358 DEBUG Engine.passfail] 1795931793 Alert: failures>5% for -9223372036854775806 sec: False
+[2026-11-29 02:56:40,358 DEBUG Engine.consolidator] Processed datapoint: 1795931793/ConsolidatingAggregator@2264157534784
+[2026-11-29 02:56:40,358 INFO Engine.final-stats] Test duration: 0:03:55
+[2026-11-29 02:56:40,358 INFO Engine.final-stats] Samples count: 4688, 0.00% failures
+[2026-11-29 02:56:40,358 INFO Engine.final-stats] Average times: total 4.501, latency 4.501, connect 0.000
+[2026-11-29 02:56:40,361 INFO Engine.final-stats] Percentiles:
++---------------+---------------+
+| Percentile, % | Resp. Time, s |
++---------------+---------------+
+|           0.0 |         0.003 |
+|          50.0 |         5.008 |
+|          90.0 |          5.02 |
+|          95.0 |         5.024 |
+|          99.0 |         5.044 |
+|          99.9 |          5.14 |
+|         100.0 |         5.156 |
++---------------+---------------+
+[2026-11-29 02:56:40,361 INFO Engine.final-stats] Request label stats:
++-------------------------+--------+---------+--------+-------+
+| label                   | status |    succ | avg_rt | error |
++-------------------------+--------+---------+--------+-------+
+| CRUD_listar_examenes    |   OK   | 100.00% |  5.017 |       |
+| CRUD_listar_pacientes   |   OK   | 100.00% |  5.015 |       |
+| CRUD_tipos_examen       |   OK   | 100.00% |  0.010 |       |
+| Crear_examen            |   OK   | 100.00% |  5.017 |       |
+| Descargar_documento     |   OK   | 100.00% |  0.012 |       |
+| Estres_listar_pacientes |   OK   | 100.00% |  5.014 |       |
+| Login                   |   OK   | 100.00% |  0.028 |       |
+| Login_estres            |   OK   | 100.00% |  0.025 |       |
+| Subir_documento         |   OK   | 100.00% |  5.019 |       |
++-------------------------+--------+---------+--------+-------+
+[2026-11-29 02:56:40,361 DEBUG Engine.console] No logger_handler or orig_stream was detected
+[2026-11-29 02:56:40,361 INFO Engine.final-stats] Test duration: 0:03:55
+[2026-11-29 02:56:40,361 INFO Engine.final-stats] Samples count: 4688, 0.00% failures
+[2026-11-29 02:56:40,361 INFO Engine.final-stats] Average times: total 4.501, latency 4.501, connect 0.000
+[2026-11-29 02:56:40,363 INFO Engine.final-stats] Percentiles:
++---------------+---------------+
+| Percentile, % | Resp. Time, s |
++---------------+---------------+
+|           0.0 |         0.003 |
+|          50.0 |         5.008 |
+|          90.0 |          5.02 |
+|          95.0 |         5.024 |
+|          99.0 |         5.044 |
+|          99.9 |          5.14 |
+|         100.0 |         5.156 |
++---------------+---------------+
+[2026-11-29 02:56:40,364 INFO Engine.final-stats] Request label stats:
++-------------------------+--------+---------+--------+-------+
+| label                   | status |    succ | avg_rt | error |
++-------------------------+--------+---------+--------+-------+
+| CRUD_listar_examenes    |   OK   | 100.00% |  5.017 |       |
+| CRUD_listar_pacientes   |   OK   | 100.00% |  5.015 |       |
+| CRUD_tipos_examen       |   OK   | 100.00% |  0.010 |       |
+| Crear_examen            |   OK   | 100.00% |  5.017 |       |
+| Descargar_documento     |   OK   | 100.00% |  0.012 |       |
+| Estres_listar_pacientes |   OK   | 100.00% |  5.014 |       |
+| Login                   |   OK   | 100.00% |  0.028 |       |
+| Login_estres            |   OK   | 100.00% |  0.025 |       |
+| Subir_documento         |   OK   | 100.00% |  5.019 |       |
++-------------------------+--------+---------+--------+-------+
+[2026-11-29 02:56:40,364 INFO Engine.final-stats] Dumping final status as CSV: reports/resumen.csv
+[2026-11-29 02:56:40,451 WARNING Engine.passfail] Failed: avg-rt>300ms for 207 sec
+[2026-11-29 02:56:40,453 DEBUG Engine] post_process: Failed: avg-rt>300ms for 207 sec
+[2026-11-29 02:56:40,456 DEBUG Engine.Configuration] Dumping YAML config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.yml
+[2026-11-29 02:56:40,473 DEBUG Engine.Configuration] Dumping JSON config into C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\effective.json
+[2026-11-29 02:56:40,474 WARNING root] Automated shutdown
+[2026-11-29 02:56:40,481 DEBUG root] AutomatedShutdown: Failed: avg-rt>300ms for 207 sec
+  File "C:\Users\vania\bzt-venv\Lib\site-packages\bzt\cli.py", line 283, in perform
+    self.engine.post_process()
+  File "C:\Users\vania\bzt-venv\Lib\site-packages\bzt\engine\engine.py", line 370, in post_process
+    reraise(exc_info, exc_value)
+  File "C:\Users\vania\bzt-venv\Lib\site-packages\bzt\utils.py", line 111, in reraise
+    raise exc
+  File "C:\Users\vania\bzt-venv\Lib\site-packages\bzt\engine\engine.py", line 356, in post_process
+    module.post_process()
+  File "C:\Users\vania\bzt-venv\Lib\site-packages\bzt\modules\passfail.py", line 135, in post_process
+    processor.post_process()
+  File "C:\Users\vania\bzt-venv\Lib\site-packages\bzt\modules\passfail.py", line 101, in post_process
+    raise AutomatedShutdown("%s" % crit)
+[2026-11-29 02:56:40,482 INFO root] Artifacts dir: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680
+[2026-11-29 02:56:40,482 WARNING root] Done performing with code: 3
+[2026-11-29 02:56:40,482 DEBUG root] Closing log handler: C:\Users\vania\Cuidarte\performance\2026-11-29_02-52-13.037680\bzt.log

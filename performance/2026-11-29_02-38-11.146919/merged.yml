@@ -1,0 +1,136 @@
+---
+execution:
+- concurrency: 50
+  hold-for: 30s
+  ramp-up: 10s
+  scenario: crud_simple
+- concurrency: 20
+  delay: 50s
+  hold-for: 30s
+  ramp-up: 10s
+  scenario: documentos
+- concurrency: 200
+  delay: 100s
+  hold-for: 60s
+  ramp-up: 60s
+  scenario: estres_200
+reporting:
+- dump-csv: reports/resumen.csv
+  failed-labels: true
+  module: final-stats
+  percentiles: true
+  summary: true
+- criteria:
+  - avg-rt of CRUD_listar_pacientes>300ms for 10s, continue as failed
+  - avg-rt of CRUD_listar_examenes>300ms for 10s, continue as failed
+  - avg-rt of Subir_documento>10s for 10s, continue as failed
+  - avg-rt of Descargar_documento>10s for 10s, continue as failed
+  - failures>5% for 10s, continue as failed
+  module: passfail
+scenarios:
+  crud_simple:
+    default-address: http://localhost:4444
+    requests:
+    - once:
+      - body:
+          nombre_usuario: ${usuario}
+          password: '********'
+        extract-jsonpath:
+          token: '********'
+        headers:
+          Content-Type: application/json
+        label: Login
+        method: POST
+        url: /autenticacion/login
+    - headers:
+        Authorization: Bearer ${token}
+      label: CRUD_listar_pacientes
+      method: GET
+      url: /pacientes
+    - headers:
+        Authorization: Bearer ${token}
+      label: CRUD_listar_examenes
+      method: GET
+      url: /examenes
+    - label: CRUD_tipos_examen
+      method: GET
+      url: /tipo-examen
+    variables:
+      password: '********'
+      usuario: admin
+  documentos:
+    default-address: http://localhost:4444
+    requests:
+    - once:
+      - body:
+          nombre_usuario: ${usuario}
+          password: '********'
+        extract-jsonpath:
+          token: '********'
+        headers:
+          Content-Type: application/json
+        label: Login
+        method: POST
+        url: /autenticacion/login
+    - body:
+        diagnosis: Prueba de carga
+        notas: Prueba automatizada
+        observaciones: Generado por Taurus
+        paciente_id: ${paciente_id}
+        tipo_examen_medico_id: ${tipo_examen_id}
+        tratamiento: N/A
+      extract-jsonpath:
+        examen_id: $.id
+      headers:
+        Authorization: Bearer ${token}
+        Content-Type: application/json
+      label: Crear_examen
+      method: POST
+      url: /examenes
+    - body:
+        examen_medico_id: ${examen_id}
+        paciente_id: ${paciente_id}
+      extract-jsonpath:
+        documento_id: $.documento.id
+      headers:
+        Authorization: Bearer ${token}
+      label: Subir_documento
+      method: POST
+      upload-files:
+      - mime-type: application/pdf
+        param: documento
+        path: files/examen.pdf
+      url: /documentos
+    - headers:
+        Authorization: Bearer ${token}
+      label: Descargar_documento
+      method: GET
+      url: /documentos/${documento_id}
+    variables:
+      paciente_id: '16'
+      password: '********'
+      tipo_examen_id: '53'
+      usuario: admin
+  estres_200:
+    default-address: http://localhost:4444
+    requests:
+    - once:
+      - body:
+          nombre_usuario: ${usuario}
+          password: '********'
+        extract-jsonpath:
+          token: '********'
+        headers:
+          Content-Type: application/json
+        label: Login_estres
+        method: POST
+        url: /autenticacion/login
+    - headers:
+        Authorization: Bearer ${token}
+      label: Estres_listar_pacientes
+      method: GET
+      url: /pacientes
+    variables:
+      password: '********'
+      usuario: admin
+

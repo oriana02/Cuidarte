@@ -1,0 +1,597 @@
+{
+ "modules": {
+  "ab": {
+   "class": "bzt.modules.ab.ApacheBenchmarkExecutor"
+  },
+  "gatling": {
+   "class": "bzt.modules.gatling.GatlingExecutor",
+   "properties": {
+    "gatling.data.file.bufferSize": 256
+   }
+  },
+  "jmeter": {
+   "class": "bzt.modules.jmeter.JMeterExecutor",
+   "protocol-handlers": {
+    "http": "bzt.jmx.http.HTTPProtocolHandler",
+    "mqtt": "bzt.jmx.mqtt.MQTTProtocolHandler",
+    "grpc": "bzt.jmx.grpc.GRPCProtocolHandler"
+   },
+   "plugins": [
+    "jpgc-casutg",
+    "jpgc-dummy",
+    "jpgc-ffw",
+    "jpgc-fifo",
+    "jpgc-functions",
+    "jpgc-json",
+    "jpgc-perfmon",
+    "jpgc-prmctl",
+    "jpgc-tst"
+   ],
+   "properties": {
+    "jmeter.save.saveservice.autoflush": "true",
+    "jmeter.save.saveservice.connect_time": "true",
+    "jmeterengine.force.system.exit": "true",
+    "summariser.name": ""
+   },
+   "version": "5.5",
+   "system-properties": {
+    "sun.net.inetaddr.ttl": 0
+   },
+   "path": "C:\\Users\\vania\\.bzt\\jmeter-taurus\\5.5\\bin\\jmeter.bat"
+  },
+  "remote-jmeter": {
+   "class": "bzt.modules.jmeter.RemoteJmeterExecutor",
+   "protocol-handlers": {
+    "http": "bzt.jmx.http.HTTPProtocolHandler",
+    "mqtt": "bzt.jmx.mqtt.MQTTProtocolHandler",
+    "grpc": "bzt.jmx.grpc.GRPCProtocolHandler"
+   }
+  },
+  "locust": {
+   "class": "bzt.modules._locustio.LocustIOExecutor"
+  },
+  "molotov": {
+   "class": "bzt.modules._molotov.MolotovExecutor"
+  },
+  "siege": {
+   "class": "bzt.modules.siege.SiegeExecutor"
+  },
+  "tsung": {
+   "class": "bzt.modules.tsung.TsungExecutor"
+  },
+  "k6": {
+   "class": "bzt.modules.k6.K6Executor"
+  },
+  "selenium": {
+   "class": "bzt.modules._selenium.SeleniumExecutor"
+  },
+  "remote-selenium": {
+   "class": "bzt.modules._selenium.RemoteSeleniumExecutor"
+  },
+  "junit": {
+   "class": "bzt.modules.java.JUnitTester"
+  },
+  "remote-junit": {
+   "class": "bzt.modules.java.RemoteJUnitTester"
+  },
+  "testng": {
+   "class": "bzt.modules.java.TestNGTester"
+  },
+  "mocha": {
+   "class": "bzt.modules.javascript.MochaTester"
+  },
+  "nunit": {
+   "class": "bzt.modules.csharp.NUnitExecutor"
+  },
+  "xunit": {
+   "class": "bzt.modules.csharp.XUnitExecutor"
+  },
+  "pytest": {
+   "class": "bzt.modules._pytest.PyTestExecutor"
+  },
+  "remote-pytest": {
+   "class": "bzt.modules._remote_pytest.RemotePyTestExecutor"
+  },
+  "robot": {
+   "class": "bzt.modules.robot.RobotExecutor"
+  },
+  "newman": {
+   "class": "bzt.modules.javascript.NewmanExecutor"
+  },
+  "apiritif": {
+   "class": "bzt.modules._apiritif.ApiritifNoseExecutor"
+  },
+  "playwright": {
+   "class": "bzt.modules.javascript.PlaywrightTester"
+  },
+  "remote-playwright": {
+   "class": "bzt.modules._remote_playwright.RemotePlaywrightExecutor"
+  },
+  "local": {
+   "class": "bzt.modules.provisioning.Local"
+  },
+  "monitoring": {
+   "class": "bzt.modules.monitoring.Monitoring"
+  },
+  "passfail": {
+   "class": "bzt.modules.passfail.PassFailStatus"
+  },
+  "shellexec": {
+   "class": "bzt.modules.shellexec.ShellExecutor"
+  },
+  "junit-xml": {
+   "class": "bzt.modules.reporting.JUnitXMLReporter"
+  },
+  "install-checker": {
+   "class": "bzt.modules.services.InstallChecker"
+  },
+  "console": {
+   "class": "bzt.modules.console.ConsoleStatusReporter"
+  },
+  "consolidator": {
+   "class": "bzt.modules.aggregator.ConsolidatingAggregator",
+   "percentiles": [
+    0.0,
+    50.0,
+    90.0,
+    95.0,
+    99.0,
+    99.9,
+    100.0
+   ]
+  },
+  "final-stats": {
+   "class": "bzt.modules.reporting.FinalStatus"
+  },
+  "functional-consolidator": {
+   "class": "bzt.modules.functional.FunctionalAggregator"
+  },
+  "influxdb-reporter": {
+   "class": "bzt.modules.influxdb_reporter.InfluxdbStatusReporter"
+  },
+  "android-emulator": {
+   "class": "bzt.modules.services.AndroidEmulatorLoader"
+  },
+  "appium": {
+   "class": "bzt.modules.services.AppiumLoader"
+  },
+  "virtual-display": {
+   "class": "bzt.modules.services.VirtualDisplay"
+  },
+  "external-results-loader": {
+   "class": "bzt.modules.external.ExternalResultsLoader"
+  },
+  "jmx-rampup": {
+   "class": "bzt.modules.services.JmeterRampup",
+   "enabled": false
+  },
+  "blazemeter": {
+   "class": "bzt.modules.blazemeter.BlazeMeterUploader"
+  },
+  "cloud": {
+   "class": "bzt.modules.blazemeter.CloudProvisioning",
+   "default-location": "us-central1-a"
+  },
+  "proxy2jmx": {
+   "class": "bzt.modules.proxy2jmx.Proxy2JMX"
+  },
+  "unpacker": {
+   "class": "bzt.modules.services.Unpacker"
+  },
+  "pip-install": {
+   "class": "bzt.modules.services.PipInstaller"
+  },
+  "screenshoter": {
+   "class": "bzt.modules.blazemeter.ServiceStubScreenshoter"
+  },
+  "capturehar": {
+   "class": "bzt.modules.blazemeter.ServiceStubCaptureHAR"
+  },
+  "final_stats": {
+   "class": "bzt.modules.reporting.FinalStatus"
+  }
+ },
+ "cli-aliases": {
+  "cloud": {
+   "provisioning": "cloud"
+  },
+  "detach": {
+   "modules": {
+    "cloud": {
+     "detach": true
+    }
+   }
+  },
+  "func": {
+   "modules": {
+    "console": {
+     "disable": true
+    }
+   },
+   "settings": {
+    "aggregator": "functional-consolidator"
+   }
+  },
+  "gui": {
+   "modules": {
+    "jmeter": {
+     "gui": true
+    }
+   }
+  },
+  "install-tools": {
+   "services": [
+    "install-checker"
+   ]
+  },
+  "local": {
+   "provisioning": "local"
+  },
+  "locations": {
+   "modules": {
+    "cloud": {
+     "dump-locations": true
+    }
+   },
+   "provisioning": "cloud"
+  },
+  "report": {
+   "reporting": [
+    "blazemeter"
+   ]
+  },
+  "public": {
+   "modules": {
+    "blazemeter": {
+     "public-report": true
+    }
+   }
+  },
+  "sequential": {
+   "modules": {
+    "local": {
+     "sequential": true
+    }
+   }
+  },
+  "lint": {
+   "cli": {
+    "linter": {
+     "lint-and-exit": true
+    }
+   }
+  },
+  "nolint": {
+   "cli": {
+    "linter": {
+     "disable": true
+    }
+   }
+  }
+ },
+ "cli": {
+  "linter": {
+   "disable": false,
+   "warn-on-unfamiliar-fields": false,
+   "ignored-warnings": [],
+   "lint-and-exit": false
+  }
+ },
+ "settings": {
+  "aggregator": "consolidator",
+  "default-executor": "jmeter",
+  "env": {
+   "OBJC_DISABLE_INITIALIZE_FORK_SAFETY": "YES",
+   "TAURUS_ARTIFACTS_DIR": "C:\\Users\\vania\\Cuidarte\\performance\\2026-11-29_02-52-13.037680"
+  }
+ },
+ "provisioning": "local",
+ "reporting": [
+  {
+   "module": "final-stats"
+  },
+  {
+   "module": "console"
+  },
+  {
+   "module": "final-stats",
+   "summary": true,
+   "percentiles": true,
+   "failed-labels": true,
+   "dump-csv": "reports/resumen.csv"
+  },
+  {
+   "module": "passfail",
+   "criteria": [
+    {
+     "subject": "avg-rt",
+     "condition": ">",
+     "threshold": "300ms",
+     "logic": "for",
+     "timeframe": "10s",
+     "label": "CRUD_listar_pacientes",
+     "stop": false,
+     "fail": true,
+     "message": null
+    },
+    {
+     "subject": "avg-rt",
+     "condition": ">",
+     "threshold": "300ms",
+     "logic": "for",
+     "timeframe": "10s",
+     "label": "CRUD_listar_examenes",
+     "stop": false,
+     "fail": true,
+     "message": null
+    },
+    {
+     "subject": "avg-rt",
+     "condition": ">",
+     "threshold": "10s",
+     "logic": "for",
+     "timeframe": "10s",
+     "label": "Subir_documento",
+     "stop": false,
+     "fail": true,
+     "message": null
+    },
+    {
+     "subject": "avg-rt",
+     "condition": ">",
+     "threshold": "10s",
+     "logic": "for",
+     "timeframe": "10s",
+     "label": "Descargar_documento",
+     "stop": false,
+     "fail": true,
+     "message": null
+    },
+    {
+     "subject": "failures",
+     "condition": ">",
+     "threshold": "5%",
+     "logic": "for",
+     "timeframe": "10s",
+     "label": "",
+     "stop": false,
+     "fail": true,
+     "message": null
+    }
+   ]
+  }
+ ],
+ "services": [
+  {
+   "module": "monitoring",
+   "local": [
+    {
+     "metrics": [
+      "cpu",
+      "mem",
+      "bytes-sent",
+      "bytes-recv",
+      "disk-read",
+      "disk-write",
+      "disk-space",
+      "engine-loop",
+      "conn-all"
+     ]
+    }
+   ]
+  }
+ ],
+ "execution": [
+  {
+   "scenario": "crud_simple",
+   "concurrency": {
+    "local": 50
+   },
+   "ramp-up": "10s",
+   "hold-for": "30s",
+   "executor": "jmeter",
+   "throughput": {}
+  },
+  {
+   "scenario": "documentos",
+   "concurrency": {
+    "local": 20
+   },
+   "ramp-up": "10s",
+   "hold-for": "30s",
+   "delay": "50s",
+   "executor": "jmeter",
+   "throughput": {}
+  },
+  {
+   "scenario": "estres_200",
+   "concurrency": {
+    "local": 200
+   },
+   "ramp-up": "60s",
+   "hold-for": "60s",
+   "delay": "100s",
+   "executor": "jmeter",
+   "throughput": {}
+  }
+ ],
+ "scenarios": {
+  "crud_simple": {
+   "default-address": "http://localhost:4444",
+   "variables": {
+    "usuario": "admin",
+    "password": "********"
+   },
+   "requests": [
+    {
+     "once": [
+      {
+       "url": "/autenticacion/login",
+       "method": "POST",
+       "headers": {
+        "Content-Type": "application/json"
+       },
+       "body": {
+        "nombre_usuario": "${usuario}",
+        "password": "********"
+       },
+       "extract-jsonpath": {
+        "token": {
+         "jsonpath": "$.token"
+        }
+       },
+       "label": "Login"
+      }
+     ]
+    },
+    {
+     "url": "/pacientes",
+     "method": "GET",
+     "headers": {
+      "Authorization": "Bearer ${token}"
+     },
+     "label": "CRUD_listar_pacientes"
+    },
+    {
+     "url": "/examenes",
+     "method": "GET",
+     "headers": {
+      "Authorization": "Bearer ${token}"
+     },
+     "label": "CRUD_listar_examenes"
+    },
+    {
+     "url": "/tipo-examen",
+     "method": "GET",
+     "label": "CRUD_tipos_examen"
+    }
+   ]
+  },
+  "documentos": {
+   "default-address": "http://localhost:4444",
+   "variables": {
+    "usuario": "admin",
+    "password": "********",
+    "paciente_id": "16",
+    "tipo_examen_id": "53"
+   },
+   "requests": [
+    {
+     "once": [
+      {
+       "url": "/autenticacion/login",
+       "method": "POST",
+       "headers": {
+        "Content-Type": "application/json"
+       },
+       "body": {
+        "nombre_usuario": "${usuario}",
+        "password": "********"
+       },
+       "extract-jsonpath": {
+        "token": {
+         "jsonpath": "$.token"
+        }
+       },
+       "label": "Login"
+      }
+     ]
+    },
+    {
+     "url": "/examenes",
+     "method": "POST",
+     "headers": {
+      "Authorization": "Bearer ${token}",
+      "Content-Type": "application/json"
+     },
+     "body": {
+      "tipo_examen_medico_id": "${tipo_examen_id}",
+      "paciente_id": "${paciente_id}",
+      "diagnosis": "Prueba de carga",
+      "tratamiento": "N/A",
+      "observaciones": "Generado por Taurus",
+      "notas": "Prueba automatizada"
+     },
+     "extract-jsonpath": {
+      "examen_id": {
+       "jsonpath": "$.id"
+      }
+     },
+     "label": "Crear_examen"
+    },
+    {
+     "url": "/documentos",
+     "method": "POST",
+     "headers": {
+      "Authorization": "Bearer ${token}"
+     },
+     "body": {
+      "examen_medico_id": "${examen_id}",
+      "paciente_id": "${paciente_id}"
+     },
+     "upload-files": [
+      {
+       "param": "documento",
+       "path": "C:\\Users\\vania\\Cuidarte\\performance\\files\\examen.pdf",
+       "mime-type": "application/pdf"
+      }
+     ],
+     "extract-jsonpath": {
+      "documento_id": {
+       "jsonpath": "$.documento.id"
+      }
+     },
+     "label": "Subir_documento"
+    },
+    {
+     "url": "/documentos/${documento_id}",
+     "method": "GET",
+     "headers": {
+      "Authorization": "Bearer ${token}"
+     },
+     "label": "Descargar_documento"
+    }
+   ]
+  },
+  "estres_200": {
+   "default-address": "http://localhost:4444",
+   "variables": {
+    "usuario": "admin",
+    "password": "********"
+   },
+   "requests": [
+    {
+     "once": [
+      {
+       "url": "/autenticacion/login",
+       "method": "POST",
+       "headers": {
+        "Content-Type": "application/json"
+       },
+       "body": {
+        "nombre_usuario": "${usuario}",
+        "password": "********"
+       },
+       "extract-jsonpath": {
+        "token": {
+         "jsonpath": "$.token"
+        }
+       },
+       "label": "Login_estres"
+      }
+     ]
+    },
+    {
+     "url": "/pacientes",
+     "method": "GET",
+     "headers": {
+      "Authorization": "Bearer ${token}"
+     },
+     "label": "Estres_listar_pacientes"
+    }
+   ]
+  }
+ },
+ "included-configs": [],
+ "version": "1.17.4"
+}
