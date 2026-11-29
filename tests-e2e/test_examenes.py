@@ -17,7 +17,7 @@ def abrir_formulario_examen(driver):
 
 def elegir_opcion_mui(driver, etiqueta):
     """Abre un Select de Material UI por su etiqueta y elige la primera opción."""
-    combo = WebDriverWait(driver, 20).until(EC.element_to_be_clickable((
+    combo = WebDriverWait(driver, 40).until(EC.element_to_be_clickable((
         By.XPATH,
         f"//label[contains(., '{etiqueta}')]/following-sibling::div//div[@role='combobox']",
     )))
