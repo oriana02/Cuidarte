@@ -2,6 +2,7 @@ import os
 from selenium.webdriver.common.by import By
 from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
+from selenium.common.exceptions import TimeoutException
 from conftest import BASE_URL, esperar, esperar_texto, hacer_login, capturar
 
 PDF_PRUEBA = os.path.abspath(
@@ -11,9 +12,20 @@ PDF_PRUEBA = os.path.abspath(
 
 def abrir_formulario_examen(driver):
     driver.get(f"{BASE_URL}/examenes")
-    WebDriverWait(driver, 40).until(EC.element_to_be_clickable(
-        (By.XPATH, "//button[@role='tab'][contains(., 'Nuevo Examen')]")
-    )).click()
+    # El click a veces no surtió efecto en CI: verificar y reintentar
+    for _ in range(3):
+        tab = WebDriverWait(driver, 40).until(EC.element_to_be_clickable(
+            (By.XPATH, "//button[@role='tab'][contains(., 'Nuevo Examen')]")
+        ))
+        tab.click()
+        try:
+            WebDriverWait(driver, 6).until(EC.visibility_of_element_located(
+                (By.XPATH, "//*[contains(text(), 'Registrar nuevo examen')]")
+            ))
+            return
+        except TimeoutException:
+            continue
+    raise AssertionError("No se pudo abrir la pestaña 'Nuevo Examen' tras 3 intentos")
 
 def elegir_opcion_mui(driver, etiqueta):
     """Abre un Select de Material UI por su etiqueta y elige la primera opción."""
