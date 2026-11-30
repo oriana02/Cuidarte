@@ -5,6 +5,9 @@ from selenium.webdriver.support.ui import WebDriverWait
 from selenium.webdriver.support import expected_conditions as EC
 from selenium.common.exceptions import TimeoutException
 from conftest import BASE_URL, esperar, esperar_texto, hacer_login, capturar
+from selenium.webdriver.common.action_chains import ActionChains
+from selenium.webdriver.common.keys import Keys
+from selenium.common.exceptions import ElementClickInterceptedException, StaleElementReferenceException
 
 PDF_PRUEBA = os.path.abspath(
     os.path.join(os.path.dirname(__file__), "..", "performance", "files", "examen.pdf")
@@ -43,15 +46,30 @@ def abrir_formulario_examen(driver):
         f"No se pudo abrir 'Nuevo Examen': aria-selected={estado}, "
         f"campo diagnosis presente={bool(driver.find_elements(By.NAME, 'diagnosis'))}")
 
-def elegir_opcion_mui(driver, etiqueta):
-    """Abre un Select de Material UI por su etiqueta y elige la primera opción."""
-    combo = WebDriverWait(driver, 40).until(EC.element_to_be_clickable((
-        By.XPATH,
-        f"//label[contains(., '{etiqueta}')]/following-sibling::div//div[@role='combobox']",
-    )))
-    combo.click()
-    esperar(driver, (By.CSS_SELECTOR, "li[role='option']")).click()
-
+def elegir_opcion_mui(driver, etiqueta, intentos=4):
+    """Abre un Select de Material UI por su etiqueta, elige la primera opción y
+    confirma que el valor quedó seleccionado."""
+    xp_combo = f"//label[contains(., '{etiqueta}')]/following-sibling::div//div[@role='combobox']"
+    listbox = (By.CSS_SELECTOR, "ul[role='listbox']")
+    for _ in range(intentos):
+        WebDriverWait(driver, 10).until(EC.invisibility_of_element_located(listbox))
+        combo = WebDriverWait(driver, 40).until(EC.element_to_be_clickable((By.XPATH, xp_combo)))
+        ActionChains(driver).move_to_element(combo).click().perform()
+        try:
+            WebDriverWait(driver, 8).until(EC.presence_of_element_located(
+                (By.CSS_SELECTOR, "ul[role='listbox'] li[role='option']")))
+            time.sleep(0.5)
+            opcion = driver.find_element(By.CSS_SELECTOR, "ul[role='listbox'] li[role='option']")
+            driver.execute_script("arguments[0].click();", opcion)
+            WebDriverWait(driver, 10).until(EC.invisibility_of_element_located(listbox))
+            WebDriverWait(driver, 5).until(lambda d: d.find_element(By.XPATH, xp_combo)
+                .text.replace("\u200b", "").strip() != "")
+            return
+        except (TimeoutException, ElementClickInterceptedException, StaleElementReferenceException):
+            ActionChains(driver).send_keys(Keys.ESCAPE).perform()
+            time.sleep(3)
+    capturar(driver, f"FALLO_opciones_{etiqueta.replace(' ', '_')}")
+    raise AssertionError(f"El select '{etiqueta}' no quedó seleccionado tras {intentos} intentos")
 
 def test_medico_crea_examen_con_documento(driver):
     hacer_login(driver, "medico", "medico")
